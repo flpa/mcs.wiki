@@ -1,4 +1,4 @@
-# Table of Contents
+# Manual
 1. [[Managing Projects]]
 2. [[Managing Tracks]]
 3. [[Settings]]
