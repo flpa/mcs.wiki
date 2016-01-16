@@ -4,3 +4,6 @@
 3. [[Settings]]
 4. [[Playback Controls]]
 5. [[Compatible Files]]
+
+# Technical Instructions
+1. [[Sonarqube]]
