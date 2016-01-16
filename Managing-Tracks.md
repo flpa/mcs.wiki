@@ -1,7 +1,7 @@
 # UI Elements
 For every added track the following elements are displayed:
 
-INSERT SCREENSHOT
+![MCS - Track UI Elements](http://stud14.technikum-wien.at/~if14b038/mcs/mcs_track_ui_elements.png)
 
 1 - waveform of track  
 2 - name of track  
@@ -25,7 +25,7 @@ You can set a track as active by clicking on the radio button next to it or on i
 
 The active track is indicated by a checked radio button and colored waveform.
 
-INSERT SCREENSHOT
+![MCS - Active and Inactive Tracks](http://stud14.technikum-wien.at/~if14b038/mcs/mcs_track_active_inactive.png)
 
 # Add Comments
 Comments can be added by clicking into the textarea beneath a track.
