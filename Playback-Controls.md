@@ -1,4 +1,4 @@
-INSERT SCREENSHOT
+![MCS - Playback Controls](http://stud14.technikum-wien.at/~if14b038/mcs/mcs_playback_controls.png)
 
 1 - play/pause - button  
 2 - stop - button  
