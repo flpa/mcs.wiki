@@ -1,0 +1,2 @@
+- Source Code should be formatted automatically using the Eclipse formatter `mcs-formatter.xml` located in the repository.
+- More to come!
