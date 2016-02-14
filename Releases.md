@@ -8,7 +8,6 @@ This page roughly explains the steps to release a new version of MCS.
 - You'll need to know the version should want to release (major, minor, fixpack)
 - Change to the master branch
 - Merge the tested state: `git merge --no-ff develop`
--
 - Local git status needs to be clean (no untracked files, unstaged changes, unpushed commits)
 
 ## Steps
