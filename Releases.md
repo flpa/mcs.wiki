@@ -28,7 +28,7 @@ Gradle can take care of creating the Git version tags and increase version numbe
 - after the release:
 - `git checkout develop`
 - `git merge master`
-- `git checkout develop`
+- `git push`
 
 ### Browser (Github release)
 - https://github.com/flpa/mcs/releases/new
