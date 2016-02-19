@@ -28,4 +28,6 @@ Gradle can take care of creating the Git version tags and increase version numbe
 
 ### Browser (Github release)
 - https://github.com/flpa/mcs/releases/new
-- Select tag created by Gradle
+- Select tag created by Gradle (e.g. v1.0.0-alpha1)
+- enter release description
+- upload the zip package created by gradle (`build/distributions/`)
