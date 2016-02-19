@@ -25,6 +25,10 @@ Gradle can take care of creating the Git version tags and increase version numbe
 - `gradle release` starts the automated Git-release
 - Gradle recommends a new release version (e.g. `v0.6.2`), sometimes this needs to be altered e.g. when doing a major release. That's because Gradle bases the recommended version on the current snapshot version.
 - Gradle prompts for the next verion - please refer to the section 'Snapshots' above
+- after the release:
+- `git checkout develop`
+- `git merge master`
+- `git checkout develop`
 
 ### Browser (Github release)
 - https://github.com/flpa/mcs/releases/new
